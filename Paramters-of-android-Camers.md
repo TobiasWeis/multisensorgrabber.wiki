@@ -1,5 +1,5 @@
 Paremters: 
-
+`
 3dnr=false;
 Infinity=Infinity;
 antibanding=50hz;
@@ -105,3 +105,4 @@ whitebalance-values=auto,incandescent,fluorescent,daylight,cloudy-daylight;
 zoom=0;
 zoom-ratios=100,104,109,114,120,125,131,138,144,151,158,166,174,182,190,200,209,219,229,240,251,263,276,289,303,317,332,348,364,381,400;
 zoom-supported=true
+`
